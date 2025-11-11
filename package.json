@@ -1,0 +1,24 @@
+{
+  "name": "ajs_my_1",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/tereshcuk/ajs_my_1#readme",
+  "bugs": {
+    "url": "https://github.com/tereshcuk/ajs_my_1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/tereshcuk/ajs_my_1.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@tereshcuk/ajs_my": "^1.0.0"
+  }
+}
